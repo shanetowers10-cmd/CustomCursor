@@ -1,4 +1,4 @@
-# Custom Cursor — Android 15 App
+# Custom Cursor — Android 15 App 
 
 A premium Android 15 app that lets you customize your physical mouse pointer (Bluetooth/OTG) system-wide using two methods: Accessibility Service overlay (no-root) and Shizuku/ADB privileged API.
 
