@@ -9,7 +9,7 @@ A premium Android 15 app that lets you customize your physical mouse pointer (Bl
 ```
 com.customcursor.app/
 ├── MainActivity.kt                      ← Single-activity Compose host
-├── model/CursorConfig.kt                ← Data model (shape, size, colors, opacity)
+├── model/CursorConfig.kt                ← Data model (shape, size, colors, opacity) 
 ├── viewmodel/CursorViewModel.kt         ← State + DataStore persistence
 ├── ui/
 │   ├── theme/  Color.kt, Theme.kt       ← Material You dark theme
